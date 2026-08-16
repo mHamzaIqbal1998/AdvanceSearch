@@ -1,6 +1,7 @@
 # Build outputs
-bin/
+AdvanceSearch/bin/
 obj/
+bin/
 
 # IDE
 .vs/
