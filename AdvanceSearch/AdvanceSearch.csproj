@@ -13,6 +13,7 @@
     <LangVersion>latest</LangVersion>
     <Nullable>disable</Nullable>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
 
   <!-- Point this to your SPT installation folder -->
@@ -73,11 +74,5 @@
       <Private>False</Private>
     </Reference>
   </ItemGroup>
-
-  <!-- Auto-deploy to SPT plugins folder on build -->
-  <Target Name="PostBuild" AfterTargets="PostBuildEvent">
-    <MakeDir Directories="$(SPTFolder)\BepInEx\plugins\AdvanceSearch" />
-    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(SPTFolder)\BepInEx\plugins\AdvanceSearch\" />
-  </Target>
 
 </Project>
